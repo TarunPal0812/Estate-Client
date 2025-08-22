@@ -23,7 +23,7 @@ const Projects = () => {
     const getAllProjects = async() => {
       try {
         const { data } = await axios.get(
-          "http://localhost:8080/api/v1/property/getProperty"
+          "https://estate-server-hx7d.onrender.com/api/v1/property/getProperty"
         );
         if (data.success) {
           setProjectsData(data.data);
