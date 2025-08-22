@@ -30,7 +30,7 @@ const Details = () => {
 
   const getSingleProperty = async () => {
     const { data } = await axios.get(
-      `http://localhost:8080/api/v1/property/getSingleProperty/${id}`,
+      `https://estate-server-hx7d.onrender.com/api/v1/property/getSingleProperty/${id}`,
       {
         headers: {
           authorization: `Bearer ${localStorage.getItem("accessToken")}`,

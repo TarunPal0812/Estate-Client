@@ -40,7 +40,10 @@ const Signup = () => {
 
     
     try {
-      const {data}  = await axios.post("http://localhost:8080/api/v1/auth/register", formData);
+      const { data } = await axios.post(
+        "https://estate-server-hx7d.onrender.com/api/v1/auth/register",
+        formData
+      );
 
       if (data.success) {
         setState("login");
@@ -75,7 +78,7 @@ const Signup = () => {
 
      try {
        const { data } = await axios.post(
-         "http://localhost:8080/api/v1/auth/signin",
+         "https://estate-server-hx7d.onrender.com/api/v1/auth/signin",
          userData
        );
 
